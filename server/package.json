@@ -1,0 +1,14 @@
+{
+  "name": "betrade-server",
+  "version": "1.0.0",
+  "description": "Betrade backend server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node scripts/seed-data.js",
+    "seed:massive": "node scripts/seed-massive-data.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
